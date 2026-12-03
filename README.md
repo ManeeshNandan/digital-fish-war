@@ -2,6 +2,26 @@
 
 A colourful ASCII multiplayer arcade game. One computer hosts the server; two to eight players join from their own browsers on the same LAN. No PostgreSQL, Redis, cloud account, CDN or internet connection is needed during gameplay.
 
+# Digital Fish War
+
+![Digital Fish War](screenshots/banner.png)
+
+**Eat. Evolve. Fight. Conquer.**
+
+An open-source ASCII LAN multiplayer combat game.
+
+## Game Artwork
+
+### Underwater Combat
+
+![Combat Concept](screenshots/combat-concept.png)
+
+### LAN Multiplayer
+
+![Multiplayer Concept](screenshots/multiplayer-concept.png)
+
+*Promotional concept artwork.*
+
 ## Quick start (Windows)
 
 1. Install Python 3.10+ on the host computer (enable Add Python to PATH).
